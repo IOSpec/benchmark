@@ -6,7 +6,6 @@ class IospecBench < Formula
   homepage "https://iospec.app"
   url "https://iospec.app/downloads/iospec-bench/iospec-bench-0.1.0.zip"
   sha256 "2c09161dca7d9624c9504aa75cff9ac9e49df44991912d10cecab368afced61f"
-  version "0.1.0"
 
   depends_on arch: :arm64
   depends_on macos: :tahoe
